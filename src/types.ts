@@ -1,7 +1,6 @@
-export enum AppStatus {
-  Idle,
-  AwaitingPayment,
-  Loading,
-  Success,
-  Error,
-}
+export type AppStatus =
+  | 'Idle'
+  | 'AwaitingPayment'
+  | 'Loading'
+  | 'Success'
+  | 'Error';

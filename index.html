@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>provE_Wow!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .crop-handle {
+        position: absolute;
+        width: 12px;
+        height: 12px;
+        background-color: #fff;
+        border: 2px solid #38bdf8; /* sky-400 */
+        border-radius: 50%;
+        z-index: 10;
+      }
+      .handle-nw { top: -6px; left: -6px; cursor: nwse-resize; }
+      .handle-ne { top: -6px; right: -6px; cursor: nesw-resize; }
+      .handle-sw { bottom: -6px; left: -6px; cursor: nesw-resize; }
+      .handle-se { bottom: -6px; right: -6px; cursor: nwse-resize; }
+      .handle-n { top: -6px; left: 50%; transform: translateX(-50%); cursor: ns-resize; }
+      .handle-s { bottom: -6px; left: 50%; transform: translateX(-50%); cursor: ns-resize; }
+      .handle-w { top: 50%; left: -6px; transform: translateY(-50%); cursor: ew-resize; }
+      .handle-e { top: 50%; right: -6px; transform: translateY(-50%); cursor: ew-resize; }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
